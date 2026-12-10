@@ -1,0 +1,4 @@
+.DS_Store
+.env
+drive-real/
+node_modules/
